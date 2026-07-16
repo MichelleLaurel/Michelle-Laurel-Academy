@@ -1,0 +1,16 @@
+Michelle-Laurel-Academy
+│
+├── package.json
+├── next.config.ts
+├── tsconfig.json
+├── tailwind.config.ts
+├── postcss.config.js
+├── app
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+│
+├── components
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   └── Footer.tsx
